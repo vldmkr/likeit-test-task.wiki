@@ -1,3 +1,4 @@
+[На главную страницу](https://github.com/vldmkr/likeit-test-task/wiki)
 ## Flowchart приложения
 
 _**(в процессе доработки)**_
