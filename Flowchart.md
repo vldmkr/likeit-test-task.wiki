@@ -2,5 +2,4 @@
 ## Flowchart приложения
 
 _**(в процессе доработки)**_
-
-![Flowchart](https://lh3.googleusercontent.com/Jw-nTXLQsL4_ITJbUQ6W1UUwT0Z-zeelx9AmRusI1JiIGm2LHcb_LkcmeodhIPrf5BAK-6AzWlrTuTA=w960-h800-rw)
+![Flowchart](https://lh4.googleusercontent.com/OvzTwZT6XCYvVr35UAdPy8FHZRKNlRimOKuH3j9LSAVah2FTJ25lH-IKomQLwRuqRf0fUeXzPxFqrwk=w1366-h672-rw)
